@@ -141,12 +141,12 @@ body {
 </head>
 
 <body>
-
+   <h3 class="title">Create New Task</h3>
 <?php include 'sidebar.php'; ?>
 
 <div class="main-content">
 <section class="section-1">
-    <h3 class="title">Create New Task</h3>
+ 
 <div style="background:#fff; padding:20px; border-radius:8px; max-width:700px; margin-left=40px">
    
     <div class="task-form-container">

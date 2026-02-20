@@ -91,7 +91,7 @@ body {
     </li>
 
     <li class="<?php echo basename($_SERVER['PHP_SELF']) == 'task.php' ? 'active' : ''; ?>">
-      <a href="task.php">MY Task</a>
+      <a href="task.php">My Task</a>
     </li>
 
     <li class="<?php echo basename($_SERVER['PHP_SELF']) == 'apply.php' ? 'active' : ''; ?>">

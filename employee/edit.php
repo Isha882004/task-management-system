@@ -73,7 +73,15 @@ if(isset($_POST['update_task'])){
     <title>edit</title>
 </head>
 <body>
-    <style>.task-form-container {
+    
+    <style>
+    .title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #1e293b;
+}
+.task-form-container {
     max-width: 650px;
     background: #ffffff;
     padding: 30px;
@@ -129,8 +137,9 @@ textarea.form-input {
     background-color: #1d4ed8;
 }
 </style>
+<h4 class="title">Edit Task</h4>
    <section class="section-1">
-    <h4 class="title">Edit Task</h4>
+    
 
     <div class="task-form-container">
         <form action="" method="POST">
